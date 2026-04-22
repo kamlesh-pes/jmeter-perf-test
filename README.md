@@ -60,23 +60,23 @@ jmeter -g result.csv -o report
 
 ### Folder structure:
 perf-tests/
-├── API_1/
-│   ├── api1_test.jmx
-│   ├── api1_data.csv
-│   └── README.md
-│
-├── API_2/
-│   ├── api2_test.jmx
-│   ├── api2_data.csv
-│   └── README.md
-│
-├── userdata/
-│   ├── usertoken.csv
-│   └── README.md
-│
-├── envconfig-dev.csv
-├── envconfig-uat.csv
-├── envconfig-perf.csv
-│
-├── run-perf-test.sh
-└── README.md
+  ├── API_1/
+  │   ├── api1_test.jmx
+  │   ├── api1_data.csv
+  │   └── README.md
+  │
+  ├── API_2/
+  │   ├── api2_test.jmx
+  │   ├── api2_data.csv
+  │   └── README.md
+  │
+  ├── userdata/
+  │   ├── usertoken.csv
+  │   └── README.md
+  │
+  ├── envconfig-dev.csv
+  ├── envconfig-uat.csv
+  ├── envconfig-perf.csv
+  │
+  ├── run-perf-test.sh
+  └── README.md
